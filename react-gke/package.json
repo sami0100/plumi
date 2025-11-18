@@ -1,0 +1,11 @@
+{
+  "name": "react-gke",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@pulumi/pulumi": "^3.0.0",
+    "@pulumi/gcp": "^6.0.0",
+    "@pulumi/kubernetes": "^4.0.0"
+  }
+}
