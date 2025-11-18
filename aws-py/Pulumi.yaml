@@ -1,0 +1,4 @@
+name: aws-py
+runtime:
+  name: python
+description: AWS infrastructure with Python
