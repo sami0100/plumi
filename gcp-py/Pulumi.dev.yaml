@@ -1,0 +1,3 @@
+config:
+  gcp:project: your-project-id
+  gcp:zone: us-central1-c
